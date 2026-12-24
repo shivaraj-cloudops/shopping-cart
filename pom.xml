@@ -105,11 +105,7 @@
             <artifactId>bootstrap</artifactId>
             <version>3.3.7</version>
         </dependency>
-             <dependency>
-    <groupId>org.jacoco</groupId> 
-    <artifactId>jacoco-maven-plugin</artifactId>
-    <version>0.8.6</version>
-</dependency>
+             
         <!-- Optional, for jQuery -->
         <dependency>
             <groupId>org.webjars</groupId>
