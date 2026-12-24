@@ -31,4 +31,4 @@ The admin password binding, test setup, Maven coverage configuration and local D
 
 Restored public fork of [shopping-cart](https://github.com/shivarajkonnur45/shopping-cart). Historical upstream contributors and commit history are retained. No independent authorship or production deployment is claimed.
 
-[Engineering profile and project directory](https://github.com/shivarajknr1997-hub)
+[Engineering profile and project directory](https://github.com/shivaraj-cloudops)
